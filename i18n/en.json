@@ -1,0 +1,10 @@
+{
+  "name": "Terminal layout",
+  "description": "Switches the keyboard layout to English when a terminal window opens.",
+  "setting_layout_index": "English layout index",
+  "setting_layout_index_desc": "Position of the English layout in kb_layout, starting from 0. Used by Hyprland, Sway and Niri.",
+  "setting_terminals": "Terminal window IDs",
+  "setting_terminals_desc": "Comma-separated app IDs (full reverse-DNS ID or its last part, case-insensitive).",
+  "missing_title": "Terminal layout: program missing",
+  "missing_body": "{program} is not installed; the keyboard layout cannot be switched."
+}
